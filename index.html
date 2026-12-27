@@ -1,90 +1,393 @@
 
-<section id="skills">
-    <h2>Technical Skills</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niraj | Professional Portfolio</title>
 
-    <!-- DATA ANALYTICS -->
-    <h3>Data Analytics</h3>
+<style>
+:root {
+  --bg: #080d18;
+  --card: #111a2b;
+  --text: #edf2ff;
+  --muted: #a7b3c9;
+  --accent: #42c8ff;
+  --border: #26354d;
+}
 
-    <div class="cards">
-        <div>
-            <h3>Python</h3>
-            <p>Data Analysis</p>
-        </div>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-        <div>
-            <h3>SQL</h3>
-            <p>Database Management & Queries</p>
-        </div>
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
 
-        <div>
-            <h3>Microsoft Excel</h3>
-            <p>Data Cleaning & Analysis</p>
-        </div>
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
 
-        <div>
-            <h3>Power BI</h3>
-            <p>Interactive Dashboards</p>
-        </div>
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #0b1322;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-        <div>
-            <h3>Data Visualization</h3>
-            <p>Data Insights & Reporting</p>
-        </div>
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--accent);
+}
 
-        <div>
-            <h3>Machine Learning</h3>
-            <p>Fundamentals</p>
-        </div>
-    </div>
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
 
-    <!-- CYBERSECURITY -->
-    <h3>Cybersecurity</h3>
+nav a {
+  color: var(--text);
+  font-size: 14px;
+}
 
-    <div class="cards">
-        <div>
-            <h3>Linux</h3>
-            <p>Commands & Security Auditing</p>
-        </div>
+nav a:hover {
+  color: var(--accent);
+}
 
-        <div>
-            <h3>Networking</h3>
-            <p>Networking Fundamentals</p>
-        </div>
+section {
+  padding: 75px 10%;
+}
 
-        <div>
-            <h3>Python</h3>
-            <p>Programming Basics</p>
-        </div>
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
 
-        <div>
-            <h3>Bash</h3>
-            <p>Shell Commands & Basics</p>
-        </div>
+.tag {
+  color: var(--accent);
+  letter-spacing: 2px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
 
-        <div>
-            <h3>Security Fundamentals</h3>
-            <p>Cybersecurity Concepts</p>
-        </div>
-    </div>
+.hero h1 {
+  font-size: clamp(42px, 7vw, 70px);
+  margin: 12px 0;
+}
 
-    <!-- CLOUD SECURITY -->
-    <h3>Cloud Security</h3>
+.hero h2 {
+  color: var(--accent);
+  font-size: clamp(20px, 3vw, 28px);
+  margin-bottom: 15px;
+}
 
-    <div class="cards">
-        <div>
-            <h3>AWS</h3>
-            <p>Currently Learning</p>
-        </div>
+p {
+  color: var(--muted);
+}
 
-        <div>
-            <h3>Cloud Security</h3>
-            <p>Currently Learning</p>
-        </div>
+.hero p {
+  max-width: 680px;
+  font-size: 17px;
+}
 
-        <div>
-            <h3>Cloud IAM</h3>
-            <p>Fundamentals - Learning</p>
-        </div>
-    </div>
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 23px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #07111c;
+  font-weight: bold;
+}
 
+.btn:hover {
+  opacity: 0.85;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 28px;
+}
+
+.section-title span {
+  color: var(--accent);
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+
+.card h3 {
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 10px 17px;
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #0b1322;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 15px 5%;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+
+  .hero {
+    min-height: 75vh;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Niraj.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="tag">Welcome to my portfolio</div>
+  <h1>Hi, I'm Niraj</h1>
+  <h2>Aspiring Cybersecurity & Cloud Security Professional</h2>
+  <p>
+    B.Sc. Computer Science student with a background in Data Analytics
+    and a growing interest in Cybersecurity and Cloud Security.
+    I enjoy learning new technologies and building practical projects.
+  </p>
+  <a class="btn" href="#projects">Explore My Work</a>
 </section>
+
+<section id="about">
+  <h2 class="section-title">About <span>Me</span></h2>
+  <div class="card">
+    <p>
+      I am a B.Sc. Computer Science student at the University of Mumbai.
+      I have completed Data Science and Analytics internship training
+      and developed skills in Python, SQL, Excel and Power BI.
+      Currently, I am expanding my knowledge in Linux, Networking,
+      Cybersecurity, AWS and Cloud Security through practical learning
+      and internship experience.
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">My <span>Education</span></h2>
+  <div class="card">
+    <h3>B.Sc. Computer Science</h3>
+    <p>University of Mumbai</p>
+    <p>Currently pursuing Semester 6</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical <span>Skills</span></h2>
+
+  <h3 style="color:#42c8ff;margin-bottom:15px;">Data Analytics</h3>
+  <div class="skill-list">
+    <span class="skill">Python</span>
+    <span class="skill">SQL</span>
+    <span class="skill">Microsoft Excel</span>
+    <span class="skill">Power BI</span>
+    <span class="skill">Data Visualization</span>
+    <span class="skill">Dashboard Development</span>
+  </div>
+
+  <h3 style="color:#42c8ff;margin:30px 0 15px;">Cybersecurity</h3>
+  <div class="skill-list">
+    <span class="skill">Linux Fundamentals</span>
+    <span class="skill">Networking Fundamentals</span>
+    <span class="skill">Linux Security Auditing</span>
+    <span class="skill">Bash Basics</span>
+    <span class="skill">Cybersecurity Fundamentals</span>
+  </div>
+
+  <h3 style="color:#42c8ff;margin:30px 0 15px;">Cloud Security - Currently Learning</h3>
+  <div class="skill-list">
+    <span class="skill">AWS Fundamentals</span>
+    <span class="skill">Cloud Security Basics</span>
+    <span class="skill">Cloud IAM Fundamentals</span>
+    <span class="skill">AWS Console</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">My <span>Projects</span></h2>
+  <div class="card-container">
+
+    <div class="card">
+      <h3>Linux Security Baseline Audit</h3>
+      <p>
+        A practical Linux security auditing project focused on
+        checking system configurations, user permissions and
+        security settings using Linux terminal commands.
+      </p>
+      <p style="margin-top:12px;"><b>Tools:</b> Linux, Terminal, Security Commands</p>
+    </div>
+
+    <div class="card">
+      <h3>Banking Fraud Detection</h3>
+      <p>
+        An academic project using transaction data to identify
+        suspicious patterns and analyze potential banking fraud.
+        Includes data analysis, machine learning and dashboard reporting.
+      </p>
+      <p style="margin-top:12px;"><b>Tools:</b> Python, SQL, Power BI, Machine Learning</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Internship <span>Experience</span></h2>
+  <div class="card-container">
+
+    <div class="card">
+      <h3>Data Science & Analytics Internship</h3>
+      <p><b>Imarticus Learning - Thane</b></p>
+      <p>120 Hours | 20 May 2026 – 27 July 2026</p>
+      <p>Grade: B</p>
+      <p style="margin-top:12px;">
+        Completed internship training in Data Science and Analytics.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Cybersecurity Internship</h3>
+      <p><b>Net.tech - Thane</b></p>
+      <p>Duration: 2 Months</p>
+      <p style="margin-top:12px;">
+        Currently participating in practical cybersecurity learning
+        and project-based internship activities.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="certificates">
+  <h2 class="section-title">Certificates & <span>Learning</span></h2>
+  <div class="card">
+    <h3>Data Science & Analytics Internship</h3>
+    <p>Imarticus Learning | Certificate of Completion | 120 Hours</p>
+    <p style="margin-top:12px;">
+      Currently learning AWS, Linux security, networking and cloud security.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact <span>Me</span></h2>
+  <div class="card">
+    <p>I'm open to internship opportunities, learning and professional connections.</p>
+
+    <div class="contact-links">
+      <p>Email:
+        <a href="mailto:bhalshankarniraj24@gmail.com">
+          bhalshankarniraj24@gmail.com
+        </a>
+      </p>
+
+      <p>LinkedIn:
+        <a href="https://www.linkedin.com/in/niraj-bhalshankar-97971936b"
+           target="_blank" rel="noopener noreferrer">
+          View My LinkedIn Profile
+        </a>
+      </p>
+
+      <p>GitHub:
+        <a href="https://github.com/bhalshankarniraj24-coder"
+           target="_blank" rel="noopener noreferrer">
+          View My GitHub
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Niraj. All Rights Reserved.
+</footer>
+
+</body>
+</html>
